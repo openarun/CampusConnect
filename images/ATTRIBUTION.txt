@@ -1,0 +1,28 @@
+Unsplash photos used in the demo (Unsplash License).
+
+These are photo *pages*, not images.unsplash.com CDN ids.
+
+office.jpg            https://unsplash.com/photos/architectural-photography-of-black-and-brown-hallway-ZtC4_rPCRXA
+about.jpg             https://unsplash.com/photos/man-wearing-black-notched-lapel-suit-jacket-in-focus-photography-WMD64tMfc4k
+contact.jpg           Sam Ferrara (@samferrara)
+                      https://unsplash.com/photos/aerial-photo-of-foggy-mountains-1527pjeb6jg
+library.jpg           Iñaki del Olmo (@inakihxz)
+                      https://unsplash.com/photos/assorted-title-of-books-piled-in-the-shelves-NIJuEQw0RKg
+cafe.jpg              Nathan Dumlao (@nate_dumlao)
+                      https://unsplash.com/photos/three-person-holding-beverage-cups-6VhPY27jdps
+ngo.jpg               Lukasz Szmigiel (@szmigieldesign)
+                      https://unsplash.com/photos/forest-trees-jFCViYFYcus
+studio.jpg            Reinhart Julian (@reinhartjulian)
+                      https://unsplash.com/photos/black-dslr-camera-floating-over-mans-hand-at-the-woods-WxM465oM4j4
+walks.jpg             Andrea Cau (@andreacau)
+                      https://unsplash.com/photos/pathway-between-high-rise-buildings-nV7GJmSq3zc
+school.jpg            Priscilla Du Preez (@priscilladupreez)
+                      https://unsplash.com/photos/three-men-laughing-while-looking-in-the-laptop-inside-room-XkKCui44iM0
+service-sites.jpg     Ilya Pavlov (@ilyapavlov)
+                      https://unsplash.com/photos/monitor-showing-java-programming-OqtafYT5kTw
+service-shops.jpg     Clark Street Mercantile (@mercantile)
+                      https://unsplash.com/photos/P3pI6xzovu0
+service-teaching.jpg  Brooke Cagle (@brookecagle)
+                      https://unsplash.com/photos/three-people-sitting-in-front-of-table-laughing-together-g1Kr4Ozfoac
+hero.jpg              Christopher Gower (@cgower)
+                      https://unsplash.com/photos/a-macbook-with-lines-of-code-on-its-screen-on-a-busy-desk-m_HRfLhgABo
