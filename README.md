@@ -1,1 +1,1 @@
-//Removed Demo link
+Welcome to CampusConnect
